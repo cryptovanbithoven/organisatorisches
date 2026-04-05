@@ -1,0 +1,193 @@
+LINKEDIN COPY-PASTE GUIDE — Christoph Egger
+Stand: April 2026
+═══════════════════════════════════════════════════════════════════════
+
+
+SCHRITT 1 — HEADLINE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Reiter: Profil bearbeiten → "Überschrift"
+
+Einzufügender Text:
+───────────────────
+Creative Technologist | 20 Jahre Medien, VR/AR & Sound | AI for Good | Wien
+
+
+═══════════════════════════════════════════════════════════════════════
+
+
+SCHRITT 2 — ÜBER MICH (About / Zusammenfassung)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Reiter: Profil bearbeiten → "Über mich" / "Info"
+
+Einzufügender Text:
+───────────────────
+Ich glaube, dass Begreifen, Begeisterung und Kohärenz der Schlüssel zu einem erfüllten Leben sind — und zu wirklich guter Arbeit.
+
+Ich führe seit langem ein Zitat mit mir:
+"Ein Messer kann einem Menschen das Leben nehmen — oder ihm ein Honigbrot schmieren."
+Für mich ist KI genau dieses Messer. Und ich habe entschieden, wofür ich es einsetze.
+
+Über 20 Jahre habe ich an der Schnittstelle von Kreativität und Technologie gearbeitet: VR/AR für Swarovski Kristallwelten, Musikproduktionen für ESC-Künstlerinnen, Gigapixel-VR-Welten, interaktive Lehr-Apps, CGI/VFX, Sound Design, Film — und Jahre als Lehrender an Akademien und Bildungseinrichtungen.
+
+Ich habe nicht alles gemacht — aber ich habe alles erlebt.
+Und genau das macht den Unterschied.
+
+Diese Breite verbinde ich jetzt mit dem, was moderne Technologie und KI möglich machen — nicht weil es Trend ist, sondern weil tiefes kreatives Verständnis und technologisches Denken genau die Kombination ist, die meistens fehlt.
+
+Motto: "KI ersetzt nicht — KI befreit."
+
+Offen für: Kooperationen · Freelance · Projekte mit echtem Impact
+
+
+═══════════════════════════════════════════════════════════════════════
+
+
+SCHRITT 3 — ERFAHRUNG 1: Grand Post GmbH
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Reiter: "Erfahrung" → Position hinzufügen / bearbeiten
+
+Titel:              Software Developer & Creative Technologist
+Unternehmen:        Grand Post GmbH
+Zeitraum:           Oktober 2021 – heute
+Ort:                Wien, Österreich
+Beschäftigung:      Teilzeit
+
+Beschreibung:
+───────────────────
+Entwicklung interner Tools und KI-gestützter Workflows für ein Film- und Musikproduktions-Studio.
+
+Highlights:
+• Entwicklung einer vollständigen Zeiterfassungs-App (PWA) mit React + FastAPI + SQLite
+  → Multi-User, Task-Management, Pausen-Tracking, CSV-Exporte, mobiler Zugang
+  → Chef-Dashboard, Rechnungsstellung, Lohnverrechnung-Exports
+• Integration von Whisper (OpenAI) für Spracheingabe (lokal, offline-fähig)
+• Aufbau einer KI-Automatisierungs-Strategie für Studio-Workflows
+• Planung und Architektur eines modularen Studio-Ökosystems (29+ Module)
+• Entwicklung von Audio/Video Quality-Control-Tools (Python, FFmpeg)
+
+Tech: React · FastAPI · Python · SQLite · TailwindCSS · PWA · Whisper · Docker
+
+
+═══════════════════════════════════════════════════════════════════════
+
+
+SCHRITT 4 — ERFAHRUNG 2: CH2 Media Inc. / CH2 Music Inc.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Reiter: "Erfahrung" → Position hinzufügen
+
+Titel:              Gründer & Creative Director
+Unternehmen:        CH2 Media Inc. / CH2 Music Inc.
+Zeitraum:           2014 – 2021
+Ort:                Innsbruck, Österreich
+Beschäftigung:      Selbstständig
+
+Beschreibung:
+───────────────────
+Eigenes kreatives Unternehmen: CH2 Media Inc. als Gesamt-Dach (Bild + Ton), CH2 Music Inc. als spezialisierter Musikzweig.
+
+• Aufbau und Betrieb eines professionellen Recording-/Soundstudios (ab 2016)
+• Musikproduktion für namhafte Künstler (u.a. Nadine Beiler, Verena Pötzl)
+• Sound Design für Marken und Produktionen (u.a. Swarovski Kristallwelten)
+• Dozent für EDM & Musikproduktion (Akademie Media Innsbruck)
+• Bild- und Medienproduktion unter dem Media-Dach
+
+Tech/Tools: Logic Pro · Ableton Live · Pro Tools · Studio-Akustik & -Design
+
+
+═══════════════════════════════════════════════════════════════════════
+
+
+SCHRITT 5 — ERFAHRUNG 3: Artfabrik
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Reiter: "Erfahrung" → Position hinzufügen
+
+Titel:              Creative Developer & Interactive Media
+Unternehmen:        Artfabrik
+Zeitraum:           ca. 2011 – 2021
+Ort:                Innsbruck, Österreich
+Website:            artfabrik.at
+Beschäftigung:      Selbstständig / Mitarbeit
+
+Beschreibung:
+───────────────────
+Creative Studio mit Fokus auf innovative digitale Erlebnisse — Film, CGI, VR/AR, Apps.
+"A creative Studio, greater than the sum of our parts."
+
+Projekte & Beiträge:
+• Swarovski Kristallwelten — 3D-Rendering (Unreal Engine), Musikkomposition, Konzeptentwicklung
+• Tourismus-App Innsbruck — Gigapixel-Panorama-Verarbeitung für VR-Erlebnis
+• Österreichische Forst — interaktive Lehr-App (Sound-Vertonung, Motion Capturing)
+• VR-Erlebnisse für Ausstellungen und Events (Oculus Rift)
+• Augmented Reality Applications
+• 3D-Scanning & Photogrammetrie (Reality Capture)
+• CGI & VFX-Produktionen
+• App Development & Gamedesign-Projekte
+
+Tech: Unity · Unreal Engine · Cinema 4D · Maya · ZBrush · Vue · Photogrammetrie · Motion Capture
+
+
+═══════════════════════════════════════════════════════════════════════
+
+
+SCHRITT 6 — AUSBILDUNG
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Reiter: "Ausbildung" → hinzufügen
+
+Eintrag 1:
+  Schule:     WDA — Werbe Design Akademie Innsbruck
+  Abschluss:  Diplom Mediendesigner (Schwerpunkt Videoproduktion)
+  Jahr:       2009
+
+Eintrag 2:
+  Schule:     Berufsschule Innsbruck
+  Abschluss:  Doppellehre — Sanitär-, Heizungs-, Klima- und Gastechniker
+  Zeitraum:   ca. 2000 – 2004
+  Hinweis:    Jahr bitte selbst prüfen und korrigieren
+
+
+═══════════════════════════════════════════════════════════════════════
+
+
+SCHRITT 7 — SPRACHEN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Reiter: "Sprachen" → hinzufügen
+
+Deutsch     →  Muttersprache
+Englisch    →  Fließend (Professional Working Proficiency)
+
+
+═══════════════════════════════════════════════════════════════════════
+
+
+SCHRITT 8 — KONTAKT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Reiter: Profil bearbeiten → "Kontaktangaben"
+
+E-Mail:     ctrips.music@gmail.com
+Standort:   Wien, Österreich
+
+
+═══════════════════════════════════════════════════════════════════════
+
+
+SCHRITT 9 — PRONOMEN (optional)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Reiter: Profil bearbeiten → "Pronomen"
+Hinweis: Das ist dein Geschlechts-Pronomen (er/ihm).
+Kannst du eintragen oder weglassen — ist optional.
+
+er/ihm
+
+
+═══════════════════════════════════════════════════════════════════════
+
+
+NACH DEM UPDATE — EMPFOHLENE ERSTE AKTIVITÄT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Sobald das Profil live ist: einen kurzen Post verfassen.
+Thema: "Ich habe mein Profil neu aufgestellt — hier bin ich."
+→ Damit signalisierst du deinem Netzwerk: ich bin jetzt sichtbar.
+
+
+═══════════════════════════════════════════════════════════════════════
+Erstellt: April 2026 | Christoph Egger | ctrips.music@gmail.com
