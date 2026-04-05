@@ -1,0 +1,96 @@
+# IDEs
+.vscode/
+.idea/
+.atom8n/
+.windsurf/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+venv/
+.venv/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temp
+*.tmp
+*.temp
+*.cache
+.cache/
+
+# Logs
+*.log
+
+# Build outputs
+dist/
+build/
+*.tgz
+*.tar.gz
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Audio/Video files (keep examples, ignore large production files)
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Docker volumes
+docker-data/
+
+# Personal/Confidential
+Persoenlich/
+Arbeitszeiten/
+Lohnzettel_*.csv
+Lohnzettel_*.jpg
+
+# Archive folders
+Archiv/
+*_ARCHIV_*/
+
+# Large project folders (keep structure, ignore build artifacts)
+GrandPost_KI_Projekt/node_modules/
+GrandPost_KI_Projekt/dist/
+VoiceNotes/frontend/node_modules/
+VoiceNotes/backend/whisper_cache/
+
+# Wertschmiede (separate workspace)
+Wertschmiede/
+Wertschmiede_ARCHIV_vor_Workspace_Trennung/
+Wertschmiede_Final/
+Wertschmiede_Ultimate/
+
+# Generated files
+*.pdf
+*.docx
+*.xlsx
