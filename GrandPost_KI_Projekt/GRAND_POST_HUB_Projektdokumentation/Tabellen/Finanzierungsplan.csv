@@ -1,0 +1,11 @@
+Quelle;Betrag_EUR;Anteil
+FFG Basisprogramm (50%);125000;50%
+Eigenanteil Grand Post;125000;50%
+GESAMT;250000;100%
+
+Szenario;Foerderung_EUR;Eigenanteil_EUR;Monatlich_18M_EUR;Enthaltene_Foerderungen
+Nur FFG (50%);125000;125000;6944;FFG
+FFG + Forschungspraemie;160000;90000;5000;FFG + 14% Forschungspraemie (35000)
+FFG + WAW Digitalisierung;150000;100000;5556;FFG + WAW (25000)
+FFG + WAW + aws;175000;75000;4167;FFG + WAW + aws (25000)
+Optimal (alle kombiniert);200000;50000;2778;FFG + WAW + aws + Forschungspraemie

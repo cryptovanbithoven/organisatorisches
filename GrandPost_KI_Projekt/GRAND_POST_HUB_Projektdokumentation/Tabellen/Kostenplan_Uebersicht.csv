@@ -1,0 +1,13 @@
+Kategorie;Teil_A_HUB;Teil_B_KI;Sonstiges;Gesamt;Anteil
+Personal;79938;96858;;176796;70.7%
+Externe Leistungen;5000;25000;;30000;12.0%
+Sonstiges/Puffer;;;29100;29100;11.6%
+Hardware/Infrastruktur;3800;7200;;11000;4.4%
+Software/Lizenzen;1475;1675;;3150;1.3%
+SUMME;90213;130733;29100;250046;100%
+;;;
+Phase;Zeitraum;Budget;Beschreibung
+Teil A: GRAND POST HUB;Monat 1-9;90200;Projektmanagement-Plattform (ohne KI)
+Teil B: GRAND-AI;Monat 10-18;130700;KI-Module + Automation
+Sonstiges;Monat 1-18;29100;Reisen + Konferenzen + Puffer
+GESAMT;18 Monate;250000;

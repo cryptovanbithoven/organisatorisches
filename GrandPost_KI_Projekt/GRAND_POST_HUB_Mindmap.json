@@ -1,0 +1,803 @@
+{
+  "schemaVersion": "1.1",
+  "kind": "mindmap-project",
+  "meta": {
+    "title": "GRAND POST HUB — Gesamtprojekt",
+    "savedAt": "2026-03-24T20:30:00.000Z"
+  },
+  "mindmap": {
+    "schemaVersion": "1.0",
+    "meta": {
+      "title": "GRAND POST HUB",
+      "createdAt": "2026-03-24T20:30:00.000Z"
+    },
+    "nodes": [
+      {
+        "id": "n-hub-root",
+        "title": "GRAND POST HUB",
+        "text": "Das Gehirn der Grand Post. Zentraler Knotenpunkt: Projekte, Studios, Team, Finanzen, Kunden, Equipment, Zeiterfassung, Gebaeudesteuerung, KI — in einer Plattform. Statt 15 Tools: ein HUB. Statt FarmersWife: eigene Loesung.\n\nStack: React + TailwindCSS + FastAPI + PostgreSQL\nCross-Platform: Browser + Desktop (Tauri) + Mobile (PWA)\n100% Lokal, DSGVO-konform, EU-souveraen",
+        "collapsed": false,
+        "position": { "x": 0, "y": 0 },
+        "style": { "color": "#5B9BD5" },
+        "groupIds": [],
+        "layerId": "layer-overview"
+      },
+
+      {
+        "id": "n-phase0",
+        "title": "PHASE 0: Konzept & Prototyp",
+        "text": "ABGESCHLOSSEN (Nov 2025 — Feb 2026)\n- Masterplan V3\n- Interaktive Demo V2 (30+ Module, 3 Perspektiven)\n- Backend-Prototyp (SQLite + FastAPI)\n- 6 Foerderantraege vorbereitet\n- Chef-Paket mit allen Dokumenten\n- FarmersWife-Vergleich + Ersatz-Strategie",
+        "collapsed": false,
+        "position": { "x": -600, "y": -300 },
+        "style": { "color": "#4CAF50" },
+        "groupIds": ["g-phasen"],
+        "layerId": "layer-overview"
+      },
+      {
+        "id": "n-phase1",
+        "title": "PHASE 1: Infrastruktur",
+        "text": "Monate 1-2: Hardware + Netzwerk + Server\n- Mac Studio M3 Ultra (Inference)\n- Mac Studio M4 Max (Training)\n- Mac Mini M4 Pro (Office Server)\n- 10GbE Switch + USV\n- VLAN, Firewall, SSL\n- Docker, FastAPI, PostgreSQL, Traefik\n- Budget: ~12.000 EUR",
+        "collapsed": false,
+        "position": { "x": -300, "y": -300 },
+        "style": { "color": "#FF9800" },
+        "groupIds": ["g-phasen"],
+        "layerId": "layer-overview"
+      },
+      {
+        "id": "n-phase2",
+        "title": "PHASE 2: Frontend",
+        "text": "Monate 2-4: Demo wird echte Web-App\n- React SPA + Vite\n- Auth-System (GF, MA, Kunde)\n- Responsive (Desktop + Tablet + Mobil)\n- Prioritaet: Zeiterfassung > Studios > Rechnungen > Dashboard\n- Budget: ~24.000 EUR (Personal)",
+        "collapsed": false,
+        "position": { "x": 0, "y": -300 },
+        "style": { "color": "#FF9800" },
+        "groupIds": ["g-phasen"],
+        "layerId": "layer-overview"
+      },
+      {
+        "id": "n-phase3",
+        "title": "PHASE 3: Backend Ausbauen",
+        "text": "Monate 3-6: Alle Module voll funktional\n- PostgreSQL Migration\n- PDF-Export, BMD/DATEV-Schnittstelle\n- E-Mail-Integration (IMAP)\n- PWA installierbar\n- Desktop-App (Tauri)\n- Budget: ~48.000 EUR",
+        "collapsed": false,
+        "position": { "x": 300, "y": -300 },
+        "style": { "color": "#FF9800" },
+        "groupIds": ["g-phasen"],
+        "layerId": "layer-overview"
+      },
+      {
+        "id": "n-phase4",
+        "title": "PHASE 4: KI-Module",
+        "text": "Monate 6-18: KI-Tools\n- Auto-Zeiterfassung (Pro Tools)\n- KI-Ordnungsagent\n- Smart Scene Detection\n- Loudness Automation\n- Intelligent Asset Tagging\n- Budget: ~96.000 EUR",
+        "collapsed": false,
+        "position": { "x": 600, "y": -300 },
+        "style": { "color": "#9C27B0" },
+        "groupIds": ["g-phasen"],
+        "layerId": "layer-overview"
+      },
+      {
+        "id": "n-phase5",
+        "title": "PHASE 5: Erweiterungen",
+        "text": "Ab Monat 12:\n- Raumsteuerung (Loxone, Vaillant, Homematic)\n- Energiemonitoring\n- Workflow-Builder (n8n)\n- SaaS-Version fuer andere Studios\n- Budget: ~70.000 EUR",
+        "collapsed": false,
+        "position": { "x": 900, "y": -300 },
+        "style": { "color": "#9C27B0" },
+        "groupIds": ["g-phasen"],
+        "layerId": "layer-overview"
+      },
+
+      {
+        "id": "n-perspektive-gf",
+        "title": "Perspektive: Geschaeftsfuehrung",
+        "text": "Zugriff auf ALLES: Dashboard, Finanzen, Rechnungen, Budgets, Team, Equipment, Zeiterfassung, Kontakte, Akquise, KI, Raumsteuerung",
+        "collapsed": false,
+        "position": { "x": -500, "y": 150 },
+        "style": { "color": "#1a4fff" },
+        "groupIds": ["g-perspektiven"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-perspektive-ma",
+        "title": "Perspektive: Mitarbeiter",
+        "text": "Meine Aufgaben, Meine Projekte, Meine Zeiterfassung, Studio-Buchung, Ideenschmiede, HUB Messenger",
+        "collapsed": false,
+        "position": { "x": -500, "y": 300 },
+        "style": { "color": "#2196F3" },
+        "groupIds": ["g-perspektiven"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-perspektive-ku",
+        "title": "Perspektive: Kunden-Portal",
+        "text": "Mein Projekt, Dailies & Review, Freigaben, Downloads, Nachrichten",
+        "collapsed": false,
+        "position": { "x": -500, "y": 450 },
+        "style": { "color": "#00BCD4" },
+        "groupIds": ["g-perspektiven"],
+        "layerId": "layer-module"
+      },
+
+      {
+        "id": "n-mod-dashboard",
+        "title": "Dashboard",
+        "text": "Ueberblick: Projekte, Finanzen, Tasks, Team, Studios. Live-Daten, KPI-Widgets.\nPerspektive: GF\nStatus: Demo fertig\nPrio Frontend: 4",
+        "collapsed": false,
+        "position": { "x": -100, "y": 100 },
+        "style": { "color": "#1a4fff" },
+        "groupIds": ["g-kern-module"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-mod-projekte",
+        "title": "Projekte",
+        "text": "Alle Projekte mit Status, Team, Fortschritt, Deadlines. Kern-Modul, wird von allem referenziert.\nPerspektive: GF\nStatus: Demo fertig\nPrio Frontend: 5",
+        "collapsed": false,
+        "position": { "x": 150, "y": 100 },
+        "style": { "color": "#1a4fff" },
+        "groupIds": ["g-kern-module"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-mod-dossier",
+        "title": "Projekt-Dossier",
+        "text": "Alles zu einem Projekt: E-Mails, Dokumente, Ordnerstruktur, Chat-Verlauf.\nPerspektive: GF\nStatus: Demo fertig",
+        "collapsed": false,
+        "position": { "x": 400, "y": 100 },
+        "style": { "color": "#1a4fff" },
+        "groupIds": ["g-kern-module"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-mod-tasks",
+        "title": "Tasks",
+        "text": "Aufgaben mit Subtasks, Auto-Tracking, Detail-Ansicht.\nPerspektive: GF, MA\nStatus: Demo fertig",
+        "collapsed": false,
+        "position": { "x": 650, "y": 100 },
+        "style": { "color": "#1a4fff" },
+        "groupIds": ["g-kern-module"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-mod-studios",
+        "title": "Studios & Booking",
+        "text": "Live-Belegung Kaiserstrasse + Seidengasse. Drag & Drop Kalender. Ersetzt FarmersWife.\nPerspektive: GF, MA\nStatus: Demo fertig\nPrio Frontend: 2",
+        "collapsed": false,
+        "position": { "x": 900, "y": 100 },
+        "style": { "color": "#1a4fff" },
+        "groupIds": ["g-kern-module"],
+        "layerId": "layer-module"
+      },
+
+      {
+        "id": "n-mod-zeiterfassung",
+        "title": "Zeiterfassung",
+        "text": "HOECHSTE PRIORITAET!\n\nTeam-Ansicht (GF): Alle MA, alle Projekte, Wochenansicht\nPersoenliche Ansicht (MA): Timer starten/stoppen\nLive-Tracking, Stunden pro Projekt/Person\nExport: CSV fuer Lohnverrechnung\n\nPhase 2: Auto-Tracking (Pro Tools Sessions)\nPhase 4: KI-basierte Erkennung\n\nTech: PWA (React + TailwindCSS)\nSpracheingabe fuer Taetigkeiten\nPausen-Management\n\nPrio Frontend: 1 — SOFORT NUTZBAR",
+        "collapsed": false,
+        "position": { "x": -100, "y": 300 },
+        "style": { "color": "#F44336" },
+        "groupIds": ["g-neue-module"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-mod-rechnungen",
+        "title": "Rechnungen & Invoicing",
+        "text": "Angebote, Rechnungen, Rate Cards, Zahlungsstatus.\nAutomatisch aus Projektdaten + Rate Cards.\nExport: CSV, PDF, BMD/DATEV (geplant).\nPerspektive: GF\nPrio Frontend: 3",
+        "collapsed": false,
+        "position": { "x": 150, "y": 300 },
+        "style": { "color": "#FF5722" },
+        "groupIds": ["g-neue-module"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-mod-budgets",
+        "title": "Projekt-Budgets",
+        "text": "Actuals vs. Plan pro Projekt. Fortschrittsbalken (gruen/orange/rot). Margen-Tracking.\nAutomatische Befuellung: Zeiterfassung x Rate Card = Actual-Kosten.\nPerspektive: GF",
+        "collapsed": false,
+        "position": { "x": 400, "y": 300 },
+        "style": { "color": "#FF5722" },
+        "groupIds": ["g-neue-module"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-mod-equipment",
+        "title": "Equipment & Geraete",
+        "text": "Inventar mit Seriennummer, Standort, Status. Kategorien: Mischpulte, Lautsprecher, Mikrofone, Server, IT.\nWartungsplanung, Check-in/out, Reparatur-Tracking.\nQR-Code Support.\nPrio Frontend: 6",
+        "collapsed": false,
+        "position": { "x": 650, "y": 300 },
+        "style": { "color": "#FF5722" },
+        "groupIds": ["g-neue-module"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-mod-kontakte",
+        "title": "Kontakte & Freelancer",
+        "text": "Kunden-DB, Freelancer-Pool mit Skills und Verfuegbarkeit. Stundensatz, bisherige Projekte.\nSchnellsuche: 'Wer kann naechste Woche Atmos mischen?'\nvCard-Export.\nPrio Frontend: 7",
+        "collapsed": false,
+        "position": { "x": 900, "y": 300 },
+        "style": { "color": "#FF5722" },
+        "groupIds": ["g-neue-module"],
+        "layerId": "layer-module"
+      },
+
+      {
+        "id": "n-mod-kalender",
+        "title": "Kalender",
+        "text": "Team-Kalender (GF): Wer arbeitet wo, Abwesenheiten.\nPersoenlicher Kalender (MA): Stundenplan, Urlaub, Krank.\niCal-Integration, Abwesenheits-Workflow.\nPrio Frontend: 8",
+        "collapsed": false,
+        "position": { "x": -100, "y": 500 },
+        "style": { "color": "#1a4fff" },
+        "groupIds": ["g-orga-module"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-mod-messenger",
+        "title": "HUB Messenger",
+        "text": "Echtzeit-Chat (WebSockets). Projekt-Kanaele, Team-Kanaele, DMs.\nDateien teilen, @Mentions, Gelesen-Status, Push-Notifications.\nE-Mail-Bridge fuer externe. Ersetzt WhatsApp geschaeftlich.\nIdentifier: E-Mail-Adresse.\nSpaeter: Separate leichte Chat-App (PWA/Tauri).\nPrio Frontend: 9",
+        "collapsed": false,
+        "position": { "x": 150, "y": 500 },
+        "style": { "color": "#1a4fff" },
+        "groupIds": ["g-orga-module"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-mod-finanzen",
+        "title": "Finanzen",
+        "text": "Budget-Uebersicht, Einnahmen, Prognosen.\nPerspektive: GF",
+        "collapsed": false,
+        "position": { "x": 400, "y": 500 },
+        "style": { "color": "#1a4fff" },
+        "groupIds": ["g-orga-module"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-mod-foerderantraege",
+        "title": "Foerderantraege",
+        "text": "Status aller Foerderungen (Produktion + KI/F&E).\nBewilligt: 400.000 EUR\nEingereicht: 165.000 EUR\nVorbereitung: 360.000 EUR\nGesamt-Potenzial: 925.000 EUR",
+        "collapsed": false,
+        "position": { "x": 650, "y": 500 },
+        "style": { "color": "#1a4fff" },
+        "groupIds": ["g-orga-module"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-mod-ideenschmiede",
+        "title": "Ideenschmiede",
+        "text": "Mitarbeiter reichen Tool-Wuensche ein.\nKI generiert strukturierte Prompts + Projektplaene.\nPipeline: Idee > KI-Analyse > Projekt > Entwicklung > Rollout.\nPrio Frontend: 10",
+        "collapsed": false,
+        "position": { "x": 900, "y": 500 },
+        "style": { "color": "#1a4fff" },
+        "groupIds": ["g-orga-module"],
+        "layerId": "layer-module"
+      },
+
+      {
+        "id": "n-mod-dreh",
+        "title": "Dreh",
+        "text": "Aktive Drehs mit Terminen und Teams.\nPerspektive: GF",
+        "collapsed": false,
+        "position": { "x": -100, "y": 700 },
+        "style": { "color": "#607D8B" },
+        "groupIds": ["g-produktion-module"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-mod-dailies",
+        "title": "Dailies",
+        "text": "Review-Status aller offenen Dailies.\nKunden-Portal: Review + Freigabe.\nPerspektive: GF, KU",
+        "collapsed": false,
+        "position": { "x": 150, "y": 700 },
+        "style": { "color": "#607D8B" },
+        "groupIds": ["g-produktion-module"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-mod-datenaustausch",
+        "title": "Datenaustausch",
+        "text": "Sichere Transfers: Aspera, S3.\nPerspektive: GF, MA",
+        "collapsed": false,
+        "position": { "x": 400, "y": 700 },
+        "style": { "color": "#607D8B" },
+        "groupIds": ["g-produktion-module"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-mod-green",
+        "title": "Green Producing",
+        "text": "CO2-Tracking, Zertifizierungen.\nPerspektive: GF, MA",
+        "collapsed": false,
+        "position": { "x": 650, "y": 700 },
+        "style": { "color": "#607D8B" },
+        "groupIds": ["g-produktion-module"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-mod-logs",
+        "title": "System-Logs",
+        "text": "Technische Uebersicht: Storage, Render-Queue.\nPerspektive: GF, MA",
+        "collapsed": false,
+        "position": { "x": 900, "y": 700 },
+        "style": { "color": "#607D8B" },
+        "groupIds": ["g-produktion-module"],
+        "layerId": "layer-module"
+      },
+      {
+        "id": "n-mod-essen",
+        "title": "Essensgruppe",
+        "text": "Koch-Planung, Bestellungen, Abrechnung.\nPerspektive: GF, MA",
+        "collapsed": false,
+        "position": { "x": 1150, "y": 700 },
+        "style": { "color": "#607D8B" },
+        "groupIds": ["g-produktion-module"],
+        "layerId": "layer-module"
+      },
+
+      {
+        "id": "n-mod-grand-ai",
+        "title": "GRAND AI Engine",
+        "text": "KI-Modelle lokal: Mistral, Whisper, YOLO, CLAP.\nInference Server: Mac Studio M3 Ultra.\nTraining Server: Mac Studio M4 Max.\n100% lokal, EU-souveraen, DSGVO.\nFoerdersumme KI: 645.000 EUR",
+        "collapsed": false,
+        "position": { "x": -100, "y": 950 },
+        "style": { "color": "#9C27B0" },
+        "groupIds": ["g-ki-module"],
+        "layerId": "layer-ki"
+      },
+      {
+        "id": "n-mod-ki-transparenz",
+        "title": "KI-Transparenz",
+        "text": "Live-Monitoring aller KI-Entscheidungen.\nAutonomiestufen: Mensch entscheidet.\nPerspektive: GF",
+        "collapsed": false,
+        "position": { "x": 150, "y": 950 },
+        "style": { "color": "#9C27B0" },
+        "groupIds": ["g-ki-module"],
+        "layerId": "layer-ki"
+      },
+      {
+        "id": "n-mod-akquise",
+        "title": "Akquise-Tracking",
+        "text": "Auslastung, KI-Empfehlungen, Pipeline.\nPerspektive: GF",
+        "collapsed": false,
+        "position": { "x": 400, "y": 950 },
+        "style": { "color": "#9C27B0" },
+        "groupIds": ["g-ki-module"],
+        "layerId": "layer-ki"
+      },
+      {
+        "id": "n-mod-auto-tracking",
+        "title": "Auto-Zeiterfassung (KI)",
+        "text": "Pro Tools Session oeffnen > HUB erkennt: Wer arbeitet an was.\nZeiterfassung startet automatisch.\nSession schliessen > Timer stoppt.\nStunden fliessen in Budget-Actuals.\nPRIO 1 der KI-Module!",
+        "collapsed": false,
+        "position": { "x": 650, "y": 950 },
+        "style": { "color": "#F44336" },
+        "groupIds": ["g-ki-module"],
+        "layerId": "layer-ki"
+      },
+      {
+        "id": "n-mod-ordnungsagent",
+        "title": "KI-Ordnungsagent",
+        "text": "File-Watcher fuer Projektordner auf K:/.\nOrdnerstruktur erzwingen.\nAutomatische Zuordnung von Dateien.",
+        "collapsed": false,
+        "position": { "x": 900, "y": 950 },
+        "style": { "color": "#9C27B0" },
+        "groupIds": ["g-ki-module"],
+        "layerId": "layer-ki"
+      },
+      {
+        "id": "n-mod-sound-ai",
+        "title": "GRAND Sound AI",
+        "text": "Tonanalyse, Lautheitspruefung, Noise Detection.\nFoerderung: FFG 180.000 EUR — Bewilligt.\nStatus: Aktiv",
+        "collapsed": false,
+        "position": { "x": -100, "y": 1150 },
+        "style": { "color": "#9C27B0" },
+        "groupIds": ["g-ki-module"],
+        "layerId": "layer-ki"
+      },
+      {
+        "id": "n-mod-vision-ai",
+        "title": "GRAND Vision AI",
+        "text": "QC-Checks, Formatvalidierung, Farbraumpruefung.\nFoerderung: aws 120.000 EUR — Eingereicht.\nStatus: In Entwicklung",
+        "collapsed": false,
+        "position": { "x": 150, "y": 1150 },
+        "style": { "color": "#9C27B0" },
+        "groupIds": ["g-ki-module"],
+        "layerId": "layer-ki"
+      },
+      {
+        "id": "n-mod-grand-engine",
+        "title": "GRAND Engine",
+        "text": "Eigene Audio-Engine Vision.\nPlugin-Integration: VST3/AU/AAX.",
+        "collapsed": false,
+        "position": { "x": 400, "y": 1150 },
+        "style": { "color": "#9C27B0" },
+        "groupIds": ["g-ki-module"],
+        "layerId": "layer-ki"
+      },
+
+      {
+        "id": "n-mod-raumsteuerung",
+        "title": "Raumsteuerung",
+        "text": "Loxone (Licht, Heizung, Jalousien, Klima) — REST-API/WebSocket\nVaillant (Gastherme) — Modbus/RS485\nHomematic IP Thermostate — CCU3/xmlrpc (NICHT Cloud!)\n\nAutomatisierung: Studio gebucht > Licht + Klima an. Studio frei > Standby.\nHistorien-Daten, Temperaturverlaeufe.\n\nStatus: Geplant (Phase 5)",
+        "collapsed": false,
+        "position": { "x": 650, "y": 1150 },
+        "style": { "color": "#795548" },
+        "groupIds": ["g-erweiterungen"],
+        "layerId": "layer-ki"
+      },
+      {
+        "id": "n-mod-energie",
+        "title": "Energiemonitoring",
+        "text": "Stromverbrauch pro Studio/Server, CO2-Bilanz.\nSmart Meter Anbindung.\nStatus: Geplant (Phase 5)",
+        "collapsed": false,
+        "position": { "x": 900, "y": 1150 },
+        "style": { "color": "#795548" },
+        "groupIds": ["g-erweiterungen"],
+        "layerId": "layer-ki"
+      },
+
+      {
+        "id": "n-tech-frontend",
+        "title": "Tech: Frontend",
+        "text": "React + Vite + TailwindCSS\nPWA (Service Worker + Manifest)\nTauri fuer Desktop (Win + Mac)\nThemes: Dark (Standard), Light, Funky\nFonts: Inter (UI), JetBrains Mono (Code)",
+        "collapsed": false,
+        "position": { "x": -500, "y": -600 },
+        "style": { "color": "#009688" },
+        "groupIds": ["g-techstack"],
+        "layerId": "layer-techstack"
+      },
+      {
+        "id": "n-tech-backend",
+        "title": "Tech: Backend",
+        "text": "FastAPI (Python)\nPostgreSQL (Produktion) + SQLite (Offline-Cache)\nDocker Container\nTraefik (Reverse Proxy)\nn8n (Orchestrierung)",
+        "collapsed": false,
+        "position": { "x": -200, "y": -600 },
+        "style": { "color": "#009688" },
+        "groupIds": ["g-techstack"],
+        "layerId": "layer-techstack"
+      },
+      {
+        "id": "n-tech-ki",
+        "title": "Tech: KI-Stack",
+        "text": "Mistral (LLM, lokal)\nWhisper (Speech-to-Text)\nYOLO (Object Detection)\nCLAP (Audio Embeddings)\nOllama/vLLM (Model Serving)\nPyTorch (Training)",
+        "collapsed": false,
+        "position": { "x": 100, "y": -600 },
+        "style": { "color": "#009688" },
+        "groupIds": ["g-techstack"],
+        "layerId": "layer-techstack"
+      },
+      {
+        "id": "n-tech-infra",
+        "title": "Tech: Infrastruktur",
+        "text": "3 Server (Inference, Training, Office)\n10GbE Netzwerk + VLAN\nSSL/TLS intern\nRAID + NAS Backup\n2 Standorte: Kaiserstrasse + Seidengasse\nAlles lokal — keine Cloud",
+        "collapsed": false,
+        "position": { "x": 400, "y": -600 },
+        "style": { "color": "#009688" },
+        "groupIds": ["g-techstack"],
+        "layerId": "layer-techstack"
+      },
+      {
+        "id": "n-tech-crossplatform",
+        "title": "Tech: Cross-Platform",
+        "text": "Browser (LAN): React SPA — Phase 1\nPWA (Mobile): Service Worker — Phase 3\nDesktop Mac: Tauri — Phase 3\nDesktop Windows: Tauri — Phase 3\nMobile iOS/Android: PWA — Phase 3",
+        "collapsed": false,
+        "position": { "x": 700, "y": -600 },
+        "style": { "color": "#009688" },
+        "groupIds": ["g-techstack"],
+        "layerId": "layer-techstack"
+      },
+
+      {
+        "id": "n-ms1",
+        "title": "MS1: Infrastruktur steht",
+        "text": "Monat 2: Hardware-Nachweis fuer Foerdergeber.\n3 Server, VLAN, PostgreSQL, FastAPI erreichbar.",
+        "collapsed": false,
+        "position": { "x": -400, "y": -100 },
+        "style": { "color": "#E91E63" },
+        "groupIds": ["g-meilensteine"],
+        "layerId": "layer-meilensteine"
+      },
+      {
+        "id": "n-ms2",
+        "title": "MS2: Frontend funktional",
+        "text": "Monat 4: Zwischen-Report.\nZeiterfassung, Studios, Rechnungen funktional.",
+        "collapsed": false,
+        "position": { "x": -100, "y": -100 },
+        "style": { "color": "#E91E63" },
+        "groupIds": ["g-meilensteine"],
+        "layerId": "layer-meilensteine"
+      },
+      {
+        "id": "n-ms3",
+        "title": "MS3: Backend komplett",
+        "text": "Monat 6: MEILENSTEIN 1 ABNAHME.\nAlle Module voll funktional mit echten Daten.",
+        "collapsed": false,
+        "position": { "x": 200, "y": -100 },
+        "style": { "color": "#E91E63" },
+        "groupIds": ["g-meilensteine"],
+        "layerId": "layer-meilensteine"
+      },
+      {
+        "id": "n-ms4",
+        "title": "MS4: Erste KI-Module",
+        "text": "Monat 9: Zwischen-Report.\nAuto-Tracking, Ordnungsagent in Beta.",
+        "collapsed": false,
+        "position": { "x": 500, "y": -100 },
+        "style": { "color": "#E91E63" },
+        "groupIds": ["g-meilensteine"],
+        "layerId": "layer-meilensteine"
+      },
+      {
+        "id": "n-ms5",
+        "title": "MS5: KI produktiv",
+        "text": "Monat 12: Zwischen-Report.\nKI-Module produktiv, Auto-Tracking laeuft.",
+        "collapsed": false,
+        "position": { "x": 800, "y": -100 },
+        "style": { "color": "#E91E63" },
+        "groupIds": ["g-meilensteine"],
+        "layerId": "layer-meilensteine"
+      },
+      {
+        "id": "n-ms7",
+        "title": "MS7: Projektabschluss",
+        "text": "Monat 18: PROJEKTABSCHLUSS.\nAlles produktiv, Team geschult.",
+        "collapsed": false,
+        "position": { "x": 1100, "y": -100 },
+        "style": { "color": "#E91E63" },
+        "groupIds": ["g-meilensteine"],
+        "layerId": "layer-meilensteine"
+      },
+
+      {
+        "id": "n-server-problem",
+        "title": "Server-Performance Problem",
+        "text": "AKTUELL: Wenn Bild-Department grosse Files loescht (Portal-Arbeit), braucht der Server so viel Performance, dass Pro Tools-Aufnahmen nicht mehr genug Performance bekommen.\n\n2 Standorte, eigene Server, alles miteinander verbunden.\nJeder arbeitet von diesen Servern runter.",
+        "collapsed": false,
+        "position": { "x": -400, "y": 1400 },
+        "style": { "color": "#F44336" },
+        "groupIds": ["g-infrastruktur"],
+        "layerId": "layer-infrastruktur"
+      },
+      {
+        "id": "n-server-loesung1",
+        "title": "Loesung: SSD-Cache/Tiering",
+        "text": "SSD-Zwischenspeicher auf dem Storage. Aktive Sessions werden auf SSD gecacht, archivierte Daten auf HDD.",
+        "collapsed": false,
+        "position": { "x": -100, "y": 1400 },
+        "style": { "color": "#9aa3b2" },
+        "groupIds": ["g-infrastruktur"],
+        "layerId": "layer-infrastruktur"
+      },
+      {
+        "id": "n-server-loesung2",
+        "title": "Loesung: QoS/Traffic Shaping",
+        "text": "Audio-Traffic wird im Netzwerk priorisiert. Loeschvorgaenge und Bild-Transfers bekommen niedrigere Prioritaet.",
+        "collapsed": false,
+        "position": { "x": 200, "y": 1400 },
+        "style": { "color": "#9aa3b2" },
+        "groupIds": ["g-infrastruktur"],
+        "layerId": "layer-infrastruktur"
+      },
+      {
+        "id": "n-server-loesung3",
+        "title": "Loesung: Separate Volumes",
+        "text": "Audio auf eigenem Volume/LUN. Bild auf separatem Volume. Keine gegenseitige Beeinflussung der I/O-Last.",
+        "collapsed": false,
+        "position": { "x": 500, "y": 1400 },
+        "style": { "color": "#9aa3b2" },
+        "groupIds": ["g-infrastruktur"],
+        "layerId": "layer-infrastruktur"
+      },
+      {
+        "id": "n-server-loesung4",
+        "title": "Loesung: Lokaler SSD-Cache",
+        "text": "Jede Workstation bekommt einen lokalen SSD-Cache. Aktive Pro Tools Sessions werden lokal zwischengespeichert.",
+        "collapsed": false,
+        "position": { "x": 800, "y": 1400 },
+        "style": { "color": "#9aa3b2" },
+        "groupIds": ["g-infrastruktur"],
+        "layerId": "layer-infrastruktur"
+      }
+    ],
+    "edges": [
+      { "id": "e-p0-p1", "from": "n-phase0", "to": "n-phase1", "direction": "right", "label": null },
+      { "id": "e-p1-p2", "from": "n-phase1", "to": "n-phase2", "direction": "right", "label": null },
+      { "id": "e-p2-p3", "from": "n-phase2", "to": "n-phase3", "direction": "right", "label": null },
+      { "id": "e-p3-p4", "from": "n-phase3", "to": "n-phase4", "direction": "right", "label": null },
+      { "id": "e-p4-p5", "from": "n-phase4", "to": "n-phase5", "direction": "right", "label": null },
+
+      { "id": "e-hub-dash", "from": "n-hub-root", "to": "n-mod-dashboard", "direction": "right", "label": null },
+      { "id": "e-hub-proj", "from": "n-hub-root", "to": "n-mod-projekte", "direction": "right", "label": null },
+      { "id": "e-hub-zeit", "from": "n-hub-root", "to": "n-mod-zeiterfassung", "direction": "right", "label": null },
+      { "id": "e-hub-rech", "from": "n-hub-root", "to": "n-mod-rechnungen", "direction": "right", "label": null },
+      { "id": "e-hub-stud", "from": "n-hub-root", "to": "n-mod-studios", "direction": "right", "label": null },
+      { "id": "e-hub-msg", "from": "n-hub-root", "to": "n-mod-messenger", "direction": "right", "label": null },
+
+      { "id": "e-proj-doss", "from": "n-mod-projekte", "to": "n-mod-dossier", "direction": "right", "label": null },
+      { "id": "e-proj-task", "from": "n-mod-projekte", "to": "n-mod-tasks", "direction": "right", "label": null },
+      { "id": "e-proj-budg", "from": "n-mod-projekte", "to": "n-mod-budgets", "direction": "right", "label": null },
+      { "id": "e-proj-daily", "from": "n-mod-projekte", "to": "n-mod-dailies", "direction": "right", "label": null },
+
+      { "id": "e-zeit-budg", "from": "n-mod-zeiterfassung", "to": "n-mod-budgets", "direction": "right", "label": "Stunden x Rate Card" },
+      { "id": "e-zeit-rech", "from": "n-mod-zeiterfassung", "to": "n-mod-rechnungen", "direction": "right", "label": "Abrechnung" },
+      { "id": "e-zeit-auto", "from": "n-mod-zeiterfassung", "to": "n-mod-auto-tracking", "direction": "right", "label": "Phase 4: KI" },
+
+      { "id": "e-stud-raum", "from": "n-mod-studios", "to": "n-mod-raumsteuerung", "direction": "right", "label": "Gebucht > Licht an" },
+      { "id": "e-stud-equip", "from": "n-mod-studios", "to": "n-mod-equipment", "direction": "right", "label": "Welches Equip im Studio" },
+
+      { "id": "e-ai-trans", "from": "n-mod-grand-ai", "to": "n-mod-ki-transparenz", "direction": "right", "label": null },
+      { "id": "e-ai-sound", "from": "n-mod-grand-ai", "to": "n-mod-sound-ai", "direction": "right", "label": null },
+      { "id": "e-ai-vision", "from": "n-mod-grand-ai", "to": "n-mod-vision-ai", "direction": "right", "label": null },
+      { "id": "e-ai-engine", "from": "n-mod-grand-ai", "to": "n-mod-grand-engine", "direction": "right", "label": null },
+      { "id": "e-ai-auto", "from": "n-mod-grand-ai", "to": "n-mod-auto-tracking", "direction": "right", "label": null },
+      { "id": "e-ai-ordnung", "from": "n-mod-grand-ai", "to": "n-mod-ordnungsagent", "direction": "right", "label": null },
+      { "id": "e-ai-akquise", "from": "n-mod-grand-ai", "to": "n-mod-akquise", "direction": "right", "label": null },
+
+      { "id": "e-raum-energie", "from": "n-mod-raumsteuerung", "to": "n-mod-energie", "direction": "right", "label": null },
+
+      { "id": "e-ms1-ms2", "from": "n-ms1", "to": "n-ms2", "direction": "right", "label": null },
+      { "id": "e-ms2-ms3", "from": "n-ms2", "to": "n-ms3", "direction": "right", "label": null },
+      { "id": "e-ms3-ms4", "from": "n-ms3", "to": "n-ms4", "direction": "right", "label": null },
+      { "id": "e-ms4-ms5", "from": "n-ms4", "to": "n-ms5", "direction": "right", "label": null },
+      { "id": "e-ms5-ms7", "from": "n-ms5", "to": "n-ms7", "direction": "right", "label": null },
+
+      { "id": "e-serv-l1", "from": "n-server-problem", "to": "n-server-loesung1", "direction": "right", "label": null },
+      { "id": "e-serv-l2", "from": "n-server-problem", "to": "n-server-loesung2", "direction": "right", "label": null },
+      { "id": "e-serv-l3", "from": "n-server-problem", "to": "n-server-loesung3", "direction": "right", "label": null },
+      { "id": "e-serv-l4", "from": "n-server-problem", "to": "n-server-loesung4", "direction": "right", "label": null },
+
+      { "id": "e-gf-dash", "from": "n-perspektive-gf", "to": "n-mod-dashboard", "direction": "right", "label": null },
+      { "id": "e-ma-zeit", "from": "n-perspektive-ma", "to": "n-mod-zeiterfassung", "direction": "right", "label": null },
+      { "id": "e-ku-daily", "from": "n-perspektive-ku", "to": "n-mod-dailies", "direction": "right", "label": null },
+
+      { "id": "e-tf-be", "from": "n-tech-frontend", "to": "n-tech-backend", "direction": "right", "label": null },
+      { "id": "e-be-ki", "from": "n-tech-backend", "to": "n-tech-ki", "direction": "right", "label": null },
+      { "id": "e-be-inf", "from": "n-tech-backend", "to": "n-tech-infra", "direction": "right", "label": null },
+      { "id": "e-tf-cp", "from": "n-tech-frontend", "to": "n-tech-crossplatform", "direction": "right", "label": null }
+    ],
+    "groups": [
+      {
+        "id": "g-phasen",
+        "name": "Phasen (0-5)",
+        "nodeIds": ["n-phase0", "n-phase1", "n-phase2", "n-phase3", "n-phase4", "n-phase5"],
+        "groupIds": []
+      },
+      {
+        "id": "g-perspektiven",
+        "name": "3 Perspektiven",
+        "nodeIds": ["n-perspektive-gf", "n-perspektive-ma", "n-perspektive-ku"],
+        "groupIds": []
+      },
+      {
+        "id": "g-kern-module",
+        "name": "Kern-Module",
+        "nodeIds": ["n-mod-dashboard", "n-mod-projekte", "n-mod-dossier", "n-mod-tasks", "n-mod-studios"],
+        "groupIds": []
+      },
+      {
+        "id": "g-neue-module",
+        "name": "Neue Module (FarmersWife-Ersatz)",
+        "nodeIds": ["n-mod-zeiterfassung", "n-mod-rechnungen", "n-mod-budgets", "n-mod-equipment", "n-mod-kontakte"],
+        "groupIds": []
+      },
+      {
+        "id": "g-orga-module",
+        "name": "Organisation & Kommunikation",
+        "nodeIds": ["n-mod-kalender", "n-mod-messenger", "n-mod-finanzen", "n-mod-foerderantraege", "n-mod-ideenschmiede"],
+        "groupIds": []
+      },
+      {
+        "id": "g-produktion-module",
+        "name": "Produktion & Postproduktion",
+        "nodeIds": ["n-mod-dreh", "n-mod-dailies", "n-mod-datenaustausch", "n-mod-green", "n-mod-logs", "n-mod-essen"],
+        "groupIds": []
+      },
+      {
+        "id": "g-ki-module",
+        "name": "KI & GRAND AI",
+        "nodeIds": ["n-mod-grand-ai", "n-mod-ki-transparenz", "n-mod-akquise", "n-mod-auto-tracking", "n-mod-ordnungsagent", "n-mod-sound-ai", "n-mod-vision-ai", "n-mod-grand-engine"],
+        "groupIds": []
+      },
+      {
+        "id": "g-erweiterungen",
+        "name": "Erweiterungen (Phase 5)",
+        "nodeIds": ["n-mod-raumsteuerung", "n-mod-energie"],
+        "groupIds": []
+      },
+      {
+        "id": "g-techstack",
+        "name": "Tech-Stack",
+        "nodeIds": ["n-tech-frontend", "n-tech-backend", "n-tech-ki", "n-tech-infra", "n-tech-crossplatform"],
+        "groupIds": []
+      },
+      {
+        "id": "g-meilensteine",
+        "name": "Meilensteine (Foerdergeber)",
+        "nodeIds": ["n-ms1", "n-ms2", "n-ms3", "n-ms4", "n-ms5", "n-ms7"],
+        "groupIds": []
+      },
+      {
+        "id": "g-infrastruktur",
+        "name": "Server-Infrastruktur & Loesungen",
+        "nodeIds": ["n-server-problem", "n-server-loesung1", "n-server-loesung2", "n-server-loesung3", "n-server-loesung4"],
+        "groupIds": []
+      }
+    ],
+    "drafts": [
+      {
+        "id": "d-loesung1",
+        "nodeId": "n-server-loesung1",
+        "status": "accepted"
+      },
+      {
+        "id": "d-loesung2",
+        "nodeId": "n-server-loesung2",
+        "status": "accepted"
+      },
+      {
+        "id": "d-loesung3",
+        "nodeId": "n-server-loesung3",
+        "status": "accepted"
+      },
+      {
+        "id": "d-loesung4",
+        "nodeId": "n-server-loesung4",
+        "status": "accepted"
+      }
+    ],
+    "layers": [
+      {
+        "id": "layer-overview",
+        "name": "Uebersicht & Phasen",
+        "visible": true,
+        "opacity": 1,
+        "locked": false,
+        "accent": "#5B9BD5"
+      },
+      {
+        "id": "layer-module",
+        "name": "Alle Module (29+)",
+        "visible": true,
+        "opacity": 1,
+        "locked": false,
+        "accent": "#FF9800"
+      },
+      {
+        "id": "layer-ki",
+        "name": "KI & Erweiterungen",
+        "visible": true,
+        "opacity": 1,
+        "locked": false,
+        "accent": "#9C27B0"
+      },
+      {
+        "id": "layer-techstack",
+        "name": "Tech-Stack & Architektur",
+        "visible": true,
+        "opacity": 0.8,
+        "locked": false,
+        "accent": "#009688"
+      },
+      {
+        "id": "layer-meilensteine",
+        "name": "Meilensteine (Foerdergeber)",
+        "visible": true,
+        "opacity": 0.9,
+        "locked": false,
+        "accent": "#E91E63"
+      },
+      {
+        "id": "layer-infrastruktur",
+        "name": "Server-Infrastruktur",
+        "visible": true,
+        "opacity": 1,
+        "locked": false,
+        "accent": "#F44336"
+      }
+    ],
+    "activeLayerId": "layer-overview"
+  },
+  "ui": {
+    "zoom": 0.3,
+    "sidebarCollapsed": false,
+    "stagePosition": {
+      "x": 400,
+      "y": 300
+    }
+  }
+}

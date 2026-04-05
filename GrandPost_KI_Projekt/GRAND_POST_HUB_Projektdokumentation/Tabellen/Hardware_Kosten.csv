@@ -1,0 +1,6 @@
+Position;Stueck;Einzelpreis_EUR;Gesamt_EUR;Verwendung
+Mac Studio M3 Ultra (96GB);1;3700;3700;Inference
+Mac Studio M4 Max (128GB);1;3500;3500;Training
+Mac Mini M4 Pro (48GB);1;1800;1800;Office
+10GbE Switch + UPS + Verkabelung;1;1500;1500;Netzwerk
+SUMME HARDWARE;;;10500;

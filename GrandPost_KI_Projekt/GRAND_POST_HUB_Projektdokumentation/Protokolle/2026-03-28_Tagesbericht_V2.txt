@@ -1,0 +1,199 @@
+TAGESBERICHT V2 — 28.03.2026
+==============================
+
+Projekt:     Zeiterfassung-App (MVP)
+Entwickler:  Christoph
+Arbeitszeit: ca. 11:18 – 20:55
+
+
+========================================================================
+TEIL 1: ZEITERFASSUNG-CORE (ca. 11:18 – 16:15)
+========================================================================
+
+ERLEDIGTE AUFGABEN
+------------------
+
+Bug-Fixes (Hoch):
+- Feierabend-Flow repariert — Timer lief nach Tagesabschluss weiter, Entry hatte leere Beschreibung
+  - Root Cause: saveEntry POST/PUT-Logik fehlerhaft (knownEntryIds State)
+  - Fix: saveEntry auf reines PUT (Upsert) vereinfacht
+  - Fix: confirmDayEnd mit Retry + State-Reset vor fetchEntries
+  - Fix: DayEndDialog bekommt jetzt currentEntry.description statt leere Variable
+  - Stuck Entry von Marco manuell abgeschlossen
+
+CSV Export (Hoch):
+- CSV statt TSV — zurueck auf Komma-getrennt wie gewuenscht
+- Task-Details im Export — Beschreibung enthaelt Tasks mit Status, Prioritaet + Zeiten
+  - Format: [erledigt] E-Mails [Hoch, 45 Min] | [offen] Planung [Mittel]
+
+Beschreibungs-Generierung (Hoch):
+- Auto-Beschreibung aus Tasks — bei Feierabend wird aus Tasks generiert:
+  - 28.03.2026: E-Mails [Hoch, 45 Min], Projektplanung [Mittel, 120 Min]
+- Prioritaeten (Hoch/Mittel/Niedrig) + Zeiten in Todos + CSV
+
+Dokument-Upload (Mittel):
+- Upload-Button in Navigation — Bueroklammer-Icon fuer alle Mitarbeiter
+- Upload pro Task — Bueroklammer bei jedem aktiven Task, aufklappbar
+  - Dokument wird mit taskId verknuepft
+  - Kompakt-Ansicht direkt im Task
+
+UI-Verbesserungen:
+- Entry-Bearbeitung — Textarea vergroessert (3 Zeilen), resize erlaubt, Placeholder
+- Task-Zeiten robuster — 3 Faelle abgedeckt (duration, end_time, laufend)
+
+
+GETESTETE USER
+--------------
+- Marco — Feierabend-Flow, Timer-Stop, Entry-Beschreibung
+- Chris — Zeiterfassung, Task-Tracking
+
+
+========================================================================
+TEIL 2: STUDIO-BUCHUNGSSYSTEM — ERWEITERUNG V3 (ca. 16:15 – 19:45)
+========================================================================
+
+UMGESETZTE FEATURES (V3)
+-------------------------
+
+1. Backup V2 erstellt
+   - Kompletter Snapshot: Backend, Frontend, DB, Changelog
+   - Abgelegt unter: versions/v2_studio-buchungen-projekte/
+   - Versionierung vor Erweiterung sichergestellt
+
+2. Taetigkeitsarten (Service Types) — Backend
+   - Neue Tabelle: service_types (id, name, description, rate_per_hour, color, sort_order, active)
+   - 6 Taetigkeiten geseedet:
+     * Recording (120 Euro/h)
+     * Editing (90 Euro/h)
+     * Mixing (150 Euro/h)
+     * Mastering (100 Euro/h)
+     * Ausspielung (60 Euro/h)
+     * Beratung (80 Euro/h)
+   - CRUD-Funktionen: create, list, update, seed
+   - API-Endpoints: GET/POST/PUT /api/service-types
+
+3. Buchungs-Erweiterung — Backend
+   - studio_bookings um neue Felder erweitert:
+     * service_type_id (FK zu service_types)
+     * status (planned -> confirmed -> completed)
+     * actual_start, actual_end, actual_duration_minutes
+     * confirmed_by, confirmed_at
+   - Migration fuer bestehende Daten (neue Spalten sicher hinzugefuegt)
+   - Index auf service_type_id und status
+
+4. Status-Workflow — Backend + API
+   - POST /api/bookings/{id}/confirm — Buchung bestaetigen (setzt actual_start/end)
+   - POST /api/bookings/{id}/complete — Buchung abschliessen
+   - Nur geplant -> bestaetigt -> abgeschlossen (kein Ueberspringen)
+
+5. Taetigkeits-Auswahl — Frontend (StudioView.jsx)
+   - Button-Grid mit 6 Taetigkeiten (farbcodiert)
+   - Im Buchungsformular + im Edit-Dialog
+   - Auswaehlbar/abwaehlbar per Klick
+
+6. Status-Anzeige — Frontend
+   - Badges in Buchungsliste: Geplant (blau), Bestaetigt (amber), Abgeschlossen (gruen)
+   - Icons: Clock, CircleDot, CheckCircle
+   - Zeitraster-Balken: gestrichelt = geplant, durchgezogen = bestaetigt/abgeschlossen
+   - Farbe basiert auf Taetigkeit statt nur Studio
+
+7. Edit-Dialog — Frontend
+   - Klick auf Buchung oeffnet Overlay-Dialog (statt direkt loeschen)
+   - Alle Felder editierbar: Zeiten, Taetigkeit, Projekt, Titel, Notiz
+   - Speichern-Button (PUT /api/bookings/{id})
+   - Loeschen-Button (rot, mit Bestaetigung)
+   - Bei abgeschlossenen Buchungen: Read-only Zusammenfassung
+
+8. Status-Workflow Buttons — Frontend (nur Chef/Admin)
+   - "Bestaetigen" Button bei geplanten Buchungen
+   - "Abschliessen" Button bei bestaetigten Buchungen
+   - Nur sichtbar fuer Chef/Admin-Rolle
+
+9. Rollenbasierte Preissichtbarkeit
+   - Mitarbeiter sehen NUR: Studio, Taetigkeit (Name), Projekt
+   - Chef/Admin sehen ZUSAETZLICH: Euro/h Preis bei jeder Taetigkeit
+   - 5 Stellen im Code abgesichert (Formular, Liste, Edit-Dialog, Balken, Abschluss-Info)
+
+10. Personenauswahl fuer Chef
+    - Chef sieht Dropdown "Person waehlen" bei neuer Buchung
+    - Pflichtfeld — Buchen-Button gesperrt bis Person gewaehlt
+    - Verhindert versehentliche Doppelbuchungen auf sich selbst
+    - Mitarbeiter buchen weiterhin automatisch fuer sich selbst
+
+
+========================================================================
+TEIL 3: BUG-FIXES + VERBESSERUNGEN (ca. 19:45 – 20:55)
+========================================================================
+
+11. Pausen nachtraeglich korrigieren
+    - Neues Feld "Pause (Minuten)" im Entry-Edit-Modus (EntryList.jsx)
+    - Auch nach Tagesabschluss editierbar
+    - Backend speichert pause_minutes korrekt (allowed_fields)
+
+12. CSV Export ueberarbeitet
+    - Semikolon (;) als Trennzeichen statt Komma (Standard fuer DE/AT Excel)
+    - Jeder Task wird als eigene Zeile exportiert
+    - Neue Spalten: Task, Status, Prioritaet, Task-Zeit (Min)
+    - Header: Datum;Start;Ende;Pause (Min);Dauer (Std);Beschreibung;Task;Status;Prioritaet;Task-Zeit (Min)
+
+13. Beschreibung nicht mehr doppelt
+    - Tagesabschluss: Tasks werden nur noch als todos gespeichert
+    - Beschreibungsfeld enthaelt nur noch den Freitext
+    - Keine Duplizierung mehr (vorher: Tasks in Beschreibung UND als Todo-Liste)
+
+14. Chef sieht alle Dokumente
+    - DocumentUpload Komponente: neues showAll-Prop
+    - ChefView uebergibt showAll={true}
+    - Ohne Filter: Chef sieht Dokumente aller Mitarbeiter
+    - Bug-Fix: showAll in useCallback-Dependencies aufgenommen
+
+15. Dokumente nachtraeglich zu Tasks hinzufuegen
+    - Backend: _load_entry_full liefert jetzt linked_tasks (via task_time_segments JOIN)
+    - Backend: _entry_to_v1_format gibt linked_tasks an Frontend weiter
+    - Jeder Task zeigt: Titel, Status, Dokument-Anzahl
+    - Bueroklammer-Button pro Task — aufklappbar mit DocumentUpload
+    - Auch nach Tagesabschluss nutzbar (Verlauf-Ansicht)
+    - Chef kann Task-Bezug der Dokumente nachvollziehen
+
+
+TECHNISCHE DETAILS
+------------------
+- Backend: database.py (~1264 Zeilen), main.py (~1157 Zeilen)
+- Frontend: StudioView.jsx (~725 Zeilen), EntryList.jsx (~233 Zeilen)
+- DB: SQLite mit Migrationen, WAL-Modus, Foreign Keys
+- Ports: Backend 8042, Frontend 3070
+- Dateien geaendert in Teil 3:
+  - EntryList.jsx (Pause-Feld, CSV, Task-Dokumente)
+  - App.jsx (Beschreibung, userId an EntryList)
+  - DocumentUpload.jsx (showAll Prop + Dependency-Fix)
+  - ChefView.jsx (showAll=true)
+  - database.py (linked_tasks in _load_entry_full)
+  - main.py (linked_tasks in _entry_to_v1_format)
+
+
+OFFENE PUNKTE (Zeiterfassung-Core)
+-----------------------------------
+- End-to-End Test des kompletten Feierabend-Flows mit neuen Fixes
+- Marco hat noch einen aktiven Entry (Test laeuft)
+- Chris hat 2 aktive Entries (Cleanup noetig bei naechstem Test)
+
+
+OFFENE PUNKTE (Studio-Buchungen)
+---------------------------------
+- Kalender-Ansichten: Umschaltbar zwischen Tagesansicht, Wochenansicht und Monatsansicht
+- Projekt-spezifische Stundensaetze (Chef kann Preis pro Projekt anpassen)
+- Tatsaechliche Zeiten bei Abschluss editierbar machen (aktuell = geplante Zeiten)
+- Rechnungslegung / Angebotsstellung auf Basis der abgeschlossenen Sessions
+- Seidengasse-Studios definieren (aktuell Platzhalter)
+- Benachrichtigungen bei Buchungsaenderungen
+
+
+VERSIONEN
+---------
+- V1: Grundlegende Studio-Buchungen (Studios + Zeitraster + Tagesansicht)
+- V2: Projekte + Projektmitglieder + Konfliktwarnungen (Backup vorhanden)
+- V3: Taetigkeiten + Status-Workflow + Edit-Dialog + Rollen-Sichtbarkeit (AKTUELL)
+
+
+Erstellt: 28.03.2026, 19:45
+Aktualisiert (V2): 28.03.2026, 20:55
