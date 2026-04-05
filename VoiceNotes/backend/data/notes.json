@@ -1,0 +1,28 @@
+[
+  {
+    "id": "0e92b9b7-fd6e-4d3f-8d41-4509e1093b2d",
+    "timestamp": "2026-04-03T09:15:52.429643+00:00",
+    "raw_text": "Hilf mir den heutigen Tag zu planen, in der Arbeit.",
+    "tags": [],
+    "category": "idee",
+    "workflow_status": "neu",
+    "share_with": [],
+    "share_date": null,
+    "reminder_date": null,
+    "audio_file": "0e92b9b7-fd6e-4d3f-8d41-4509e1093b2d.webm",
+    "doc_text": null
+  },
+  {
+    "id": "9a70734f-eec5-4844-b51e-b0c2c078dd23",
+    "timestamp": "2026-04-03T02:48:50.511068+00:00",
+    "raw_text": "Okay, hilf mir meine Ideen, Visionen zu archivieren und effizienter zu werden, um die Menschheit voran zu bringen in eine positive Zeit.",
+    "tags": [],
+    "category": "frage",
+    "workflow_status": "neu",
+    "share_with": [],
+    "share_date": null,
+    "reminder_date": null,
+    "audio_file": "9a70734f-eec5-4844-b51e-b0c2c078dd23.webm",
+    "doc_text": null
+  }
+]

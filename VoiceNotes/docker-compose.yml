@@ -1,0 +1,27 @@
+services:
+  backend:
+    build: ./backend
+    container_name: voicenotes-backend
+    ports:
+      - "8044:8044"
+    volumes:
+      - ./backend/data:/app/data
+      - whisper_cache:/root/.cache/whisper
+    restart: always
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8044/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  frontend:
+    build: ./frontend
+    container_name: voicenotes-frontend
+    ports:
+      - "3073:80"
+    depends_on:
+      - backend
+    restart: always
+
+volumes:
+  whisper_cache:
